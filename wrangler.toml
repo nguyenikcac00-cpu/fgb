@@ -1,0 +1,5 @@
+name = "dsaf-static-site"
+compatibility_date = "2026-01-20"
+
+# Serve the current directory as static assets.
+assets = { directory = "." }
